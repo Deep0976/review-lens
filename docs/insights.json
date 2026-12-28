@@ -1,27 +1,27 @@
 {
  "model": "gemini-3-flash-preview",
- "updated": "27|12|2026",
+ "updated": "28|12|2026",
  "date_range": [
-  "2026-09-12",
-  "2026-12-26"
+  "2026-09-13",
+  "2026-12-27"
  ],
  "total_reviews": 2000,
- "skipped_short": 774,
- "analyzed": 1226,
+ "skipped_short": 773,
+ "analyzed": 1227,
  "quote_attribution_rate": 0.995,
- "churn_reviews": 85,
+ "churn_reviews": 86,
  "apps": {
   "PW": {
    "reviews": 500,
-   "avg_rating": 4.3
+   "avg_rating": 4.32
   },
   "Vedantu": {
    "reviews": 500,
-   "avg_rating": 4.53
+   "avg_rating": 4.51
   },
   "Unacademy": {
    "reviews": 500,
-   "avg_rating": 3.36
+   "avg_rating": 3.37
   },
   "ALLEN": {
    "reviews": 500,
@@ -31,12 +31,12 @@
  "themes": [
   {
    "name": "General Appreciation & Faculty Praise",
-   "count": 726,
+   "count": 720,
    "by_app": {
-    "Vedantu": 227,
-    "Unacademy": 131,
-    "ALLEN": 169,
-    "PW": 199
+    "Vedantu": 224,
+    "Unacademy": 132,
+    "ALLEN": 168,
+    "PW": 196
    },
    "avg_rating": 4.72,
    "churn": 11,
@@ -48,7 +48,7 @@
      "app": "Vedantu",
      "rating": 5,
      "date": "2026-11-26",
-     "thumbs": 55,
+     "thumbs": 58,
      "quote": "excellent learning app for students",
      "text": "⭐⭐⭐⭐⭐ Vedantu is an excellent learning app for students. The teachers explain concepts in a simple and easy-to-understand way. The app is very helpful for improving knowledge, understanding difficult topics, and learning effectively. The study materials and teaching methods are very good. I really like this app and would recommend it to other students. Thank you, Vedantu, for making learning easier and more enjoyable!",
      "churn": false
@@ -88,7 +88,7 @@
      "app": "PW",
      "rating": 5,
      "date": "2026-12-22",
-     "thumbs": 27,
+     "thumbs": 29,
      "quote": "The teachers are very cool",
      "text": "This app is very good and it is really an amazing app for students, a loser kid can become a topper here and it is many times more than what I had heard about this app.This has made my studies very good.The teachers are very cool, meaning such teachers cannot be found.Thank you so much for providing us such an app, if this had not happened then what would have happened to us.So I would like to tell my client that you can study from anywhere but become a topper from here.",
      "churn": false
@@ -98,7 +98,7 @@
      "app": "ALLEN",
      "rating": 5,
      "date": "2026-12-06",
-     "thumbs": 22,
+     "thumbs": 23,
      "quote": "it is so useful",
      "text": "I read in allen. so they gave us this app, it is so useful every update is here all time table test score notifications batch class videos . it is so useful for school students specially it's so sorry good you should also addmission the allen you will feel happy there is also canteen and every teacher is friendly to every one . there is a exam of scholarship in which you have to appear the exam in your center if you get some scholarship atleast 10 percent you will get some discount in admission.",
      "churn": false
@@ -184,6 +184,16 @@
      "churn": false
     },
     {
+     "id": "f1685a35-22de-4b6e-ac2e-377028f43f01",
+     "app": "PW",
+     "rating": 1,
+     "date": "2026-12-24",
+     "thumbs": 7,
+     "quote": "keep changing the faculty later",
+     "text": "They show good teachers before we join, but keep changing the faculty later. The helpline is useless as nobody answers calls. New batches are created every time, and we're expected to pay extra. Please cover everything in the batch we've already paid for. Even after giving teacher ratings and feedback, nothing changes. Please take students' complaints seriously.",
+     "churn": false
+    },
+    {
      "id": "6ff0af7d-0bd2-4682-8e01-3eb7afb2318c",
      "app": "Unacademy",
      "rating": 5,
@@ -211,16 +221,6 @@
      "thumbs": 6,
      "quote": "the way the teacher explain complex science and math concepts",
      "text": "thank you so much physics wallah for launching such and amazing class 9th new batch joining this batch has been the best season for my studies. the way the teacher explain complex science and math concepts from the very basic makes learning so easy fun and engaging. when never I have a doubt the teachers and support system ensure that every concept is crystal clear. the regular practice tests and revision seasons are building a very strong foundation for my future preparations.",
-     "churn": false
-    },
-    {
-     "id": "f1685a35-22de-4b6e-ac2e-377028f43f01",
-     "app": "PW",
-     "rating": 1,
-     "date": "2026-12-24",
-     "thumbs": 5,
-     "quote": "keep changing the faculty later",
-     "text": "They show good teachers before we join, but keep changing the faculty later. The helpline is useless as nobody answers calls. New batches are created every time, and we're expected to pay extra. Please cover everything in the batch we've already paid for. Even after giving teacher ratings and feedback, nothing changes. Please take students' complaints seriously.",
      "churn": false
     },
     {
@@ -272,6 +272,16 @@
      "quote": "This platform is waste of money",
      "text": "This platform is the worst platform. Don't purchase any course from this app. This platform is waste of money and time.",
      "churn": true
+    },
+    {
+     "id": "382ea771-4336-4d12-83c4-9dc49a640961",
+     "app": "PW",
+     "rating": 5,
+     "date": "2026-12-25",
+     "thumbs": 4,
+     "quote": "The teachers' way of explaining is very simple and effective",
+     "text": "The PW app is a great platform for studying. The teachers' way of explaining is very simple and effective, making even difficult concepts easy to understand. Live classes, Daily Practice Problems (DPPs), and test series have given a new direction to my preparation. Thank you to the entire PW team for providing such amazing quality education at a low fee!😊",
+     "churn": false
     },
     {
      "id": "9dfa4dd1-323f-495b-ac36-e3cb90660054",
@@ -564,16 +574,6 @@
      "churn": false
     },
     {
-     "id": "382ea771-4336-4d12-83c4-9dc49a640961",
-     "app": "PW",
-     "rating": 5,
-     "date": "2026-12-25",
-     "thumbs": 2,
-     "quote": "The teachers' way of explaining is very simple and effective",
-     "text": "The PW app is a great platform for studying. The teachers' way of explaining is very simple and effective, making even difficult concepts easy to understand. Live classes, Daily Practice Problems (DPPs), and test series have given a new direction to my preparation. Thank you to the entire PW team for providing such amazing quality education at a low fee!😊",
-     "churn": false
-    },
-    {
      "id": "999b5bcc-fa01-4a9a-9aed-edb0eb34e96f",
      "app": "PW",
      "rating": 5,
@@ -581,6 +581,16 @@
      "thumbs": 2,
      "quote": "This Is My Online Platform",
      "text": "I m Feature IITIan ...And This Is My Online Platform",
+     "churn": false
+    },
+    {
+     "id": "aa23b7e9-d2ea-449e-99e7-0a86bc77cbf6",
+     "app": "PW",
+     "rating": 5,
+     "date": "2026-12-25",
+     "thumbs": 2,
+     "quote": "mixed one",
+     "text": "My experience with the PW app has been a mixed one. The app provides good-quality lectures, helpful teachers and affordable batches. The teachers explain concepts in a way that makes learning easier, especially for students preparing for competitive exams. However, there are some areas that need improvement. Sometimes students face technical issues, payment problems and difficulties navigating the app. The overall experience could be much better if the app were smoother and more user-friendly.",
      "churn": false
     },
     {
@@ -624,6 +634,16 @@
      "churn": false
     },
     {
+     "id": "bcda9025-d2ba-4357-b065-9268ece9aafc",
+     "app": "ALLEN",
+     "rating": 1,
+     "date": "2026-12-18",
+     "thumbs": 1,
+     "quote": "The Allen is to good for all students",
+     "text": "The Allen is to good for all students because my all doubt were cleared , The teachers were teaching good and clearing all questions those we have. I got good knowledge from allen . Thank you.",
+     "churn": false
+    },
+    {
      "id": "d872d710-2694-4f54-adfa-e7d6ea0f4db1",
      "app": "PW",
      "rating": 1,
@@ -631,6 +651,16 @@
      "thumbs": 1,
      "quote": "not detailed explanations",
      "text": "very bad experience not detailed explanations",
+     "churn": false
+    },
+    {
+     "id": "ee387dc7-e4df-4595-b595-e56095663d80",
+     "app": "ALLEN",
+     "rating": 1,
+     "date": "2026-12-24",
+     "thumbs": 1,
+     "quote": "quality of the classes",
+     "text": "The institute has failed to recognise and respect other relegions besides hinduism, it has consistently lacked in accepting and considering dates and events of other cultural celebrations of other relegions. For example there is no holidays for Christmas and sundays are also working days. The institute also does not follow the government calender and does what they please to be fit for them. The prices of the coaching fees are also ridiculously high considering the quality of the classes.",
      "churn": false
     },
     {
@@ -811,16 +841,6 @@
      "thumbs": 1,
      "quote": "very good app for studies",
      "text": "very good app for studies",
-     "churn": false
-    },
-    {
-     "id": "c1ea5bea-04a6-4da4-b47b-e3b2b05f47c2",
-     "app": "Vedantu",
-     "rating": 5,
-     "date": "2026-09-12",
-     "thumbs": 1,
-     "quote": "best app neet Student ke liye",
-     "text": "best app neet Student ke liye",
      "churn": false
     },
     {
@@ -1494,16 +1514,6 @@
      "churn": false
     },
     {
-     "id": "8dab8304-2a70-4dd4-a331-a2009d86546a",
-     "app": "PW",
-     "rating": 5,
-     "date": "2026-12-21",
-     "thumbs": 1,
-     "quote": "great Teacher. great Experience.",
-     "text": "I was studying here when I was in 9th grade now I am in 11th . It's really a great experience of mine . It really improved my marks . bcz of only this I was topper of my class 😇🤠. And I am humbly thankful that all facilities are in PW . great Teacher. great Experience. gives you the best results.",
-     "churn": false
-    },
-    {
      "id": "1554380e-cbca-4197-8ec5-29f66b2ed19f",
      "app": "PW",
      "rating": 5,
@@ -1644,6 +1654,16 @@
      "churn": false
     },
     {
+     "id": "909abd26-5ca3-447d-8b05-15af8925ba88",
+     "app": "ALLEN",
+     "rating": 5,
+     "date": "2026-12-25",
+     "thumbs": 1,
+     "quote": "It is the best app for online learning",
+     "text": "It is the best app for online learning.It provides free video lectures,notes,practice sets and free test papers. It has also best offline coaching Centre where we get to see AIR 1 in JEE and neet .",
+     "churn": false
+    },
+    {
      "id": "e43faa8c-c7da-4715-a9ce-53d3ccced28b",
      "app": "PW",
      "rating": 5,
@@ -1671,6 +1691,16 @@
      "thumbs": 1,
      "quote": "Great UI interface",
      "text": "The best study app I have ever used. Great UI interface and great study content.",
+     "churn": false
+    },
+    {
+     "id": "75394e7a-c1b9-438a-a8a0-db20cbfbb32f",
+     "app": "PW",
+     "rating": 5,
+     "date": "2026-12-26",
+     "thumbs": 1,
+     "quote": "best platform for neet asperiment",
+     "text": "best platform for neet asperiment hindi medium ke liyen",
      "churn": false
     },
     {
@@ -1774,16 +1804,6 @@
      "churn": true
     },
     {
-     "id": "bcda9025-d2ba-4357-b065-9268ece9aafc",
-     "app": "ALLEN",
-     "rating": 1,
-     "date": "2026-12-18",
-     "thumbs": 0,
-     "quote": "The Allen is to good for all students",
-     "text": "The Allen is to good for all students because my all doubt were cleared , The teachers were teaching good and clearing all questions those we have. I got good knowledge from allen . Thank you.",
-     "churn": false
-    },
-    {
      "id": "3b1a9c41-0881-4c80-985b-9c6d842504f2",
      "app": "PW",
      "rating": 1,
@@ -1791,16 +1811,6 @@
      "thumbs": 0,
      "quote": "very bad pw not supported students",
      "text": "very bad pw not supported students",
-     "churn": false
-    },
-    {
-     "id": "ee387dc7-e4df-4595-b595-e56095663d80",
-     "app": "ALLEN",
-     "rating": 1,
-     "date": "2026-12-24",
-     "thumbs": 0,
-     "quote": "quality of the classes",
-     "text": "The institute has failed to recognise and respect other relegions besides hinduism, it has consistently lacked in accepting and considering dates and events of other cultural celebrations of other relegions. For example there is no holidays for Christmas and sundays are also working days. The institute also does not follow the government calender and does what they please to be fit for them. The prices of the coaching fees are also ridiculously high considering the quality of the classes.",
      "churn": false
     },
     {
@@ -1844,6 +1854,16 @@
      "churn": true
     },
     {
+     "id": "607ec476-cc49-4e23-9ca3-1608d70f2236",
+     "app": "PW",
+     "rating": 1,
+     "date": "2026-12-26",
+     "thumbs": 0,
+     "quote": "such a bad worst course",
+     "text": "such a bad worst course of jam economics",
+     "churn": false
+    },
+    {
      "id": "e98f1e07-0b41-4ffb-a865-ad78b8fc267b",
      "app": "ALLEN",
      "rating": 2,
@@ -1871,16 +1891,6 @@
      "thumbs": 0,
      "quote": "Learning from you has been a great experience.",
      "text": "Learning from you has been a great experience.",
-     "churn": false
-    },
-    {
-     "id": "a34ee948-4add-4066-9d49-56db19c292e9",
-     "app": "PW",
-     "rating": 2,
-     "date": "2026-12-21",
-     "thumbs": 0,
-     "quote": "This is best class",
-     "text": "This is best class💪",
      "churn": false
     },
     {
@@ -2194,26 +2204,6 @@
      "churn": false
     },
     {
-     "id": "b3ec75d1-3f02-49a6-8aa2-ed7f498566d9",
-     "app": "PW",
-     "rating": 4,
-     "date": "2026-12-21",
-     "thumbs": 0,
-     "quote": "good classes",
-     "text": "good classes exam prepration",
-     "churn": false
-    },
-    {
-     "id": "be0d2350-add7-4043-9520-8559af9a82dc",
-     "app": "PW",
-     "rating": 4,
-     "date": "2026-12-21",
-     "thumbs": 0,
-     "quote": "very good experience",
-     "text": "It was a very good experience after using this app since 1.5 years ...",
-     "churn": false
-    },
-    {
      "id": "15fbe1e1-b3a7-46ea-a126-0a8a8c257fbe",
      "app": "ALLEN",
      "rating": 4,
@@ -2251,6 +2241,16 @@
      "thumbs": 0,
      "quote": "it is best app but somewhat ther is a mistake",
      "text": "it is best app but somewhat ther is a mistake that it",
+     "churn": false
+    },
+    {
+     "id": "9d94c62e-3c54-427a-879b-fd7ca032d6d3",
+     "app": "Vedantu",
+     "rating": 4,
+     "date": "2026-12-26",
+     "thumbs": 0,
+     "quote": "it's a good app",
+     "text": "it's a good app",
      "churn": false
     },
     {
@@ -2584,46 +2584,6 @@
      "churn": false
     },
     {
-     "id": "9b6fbc68-d7eb-4bc2-af22-177318338f2f",
-     "app": "Vedantu",
-     "rating": 5,
-     "date": "2026-09-13",
-     "thumbs": 0,
-     "quote": "outstanding content",
-     "text": "outstanding content given by team",
-     "churn": false
-    },
-    {
-     "id": "f158bbbc-cf2c-4947-a288-2f2287f54797",
-     "app": "Vedantu",
-     "rating": 5,
-     "date": "2026-09-12",
-     "thumbs": 0,
-     "quote": "teacher's are best way of teaching",
-     "text": "teacher's are best way of teaching , thanks to them ❤️❤️🥰🥰🥰🥰🥰🥰🥰",
-     "churn": false
-    },
-    {
-     "id": "96c29d79-83ca-4e65-a5c4-adfcb53f6161",
-     "app": "Vedantu",
-     "rating": 5,
-     "date": "2026-09-12",
-     "thumbs": 0,
-     "quote": "I like it very much",
-     "text": "I like it very much",
-     "churn": false
-    },
-    {
-     "id": "8c638569-507a-43da-a338-5f2b10add97b",
-     "app": "Vedantu",
-     "rating": 5,
-     "date": "2026-09-12",
-     "thumbs": 0,
-     "quote": "this app is great!!!",
-     "text": "this app is great!!!",
-     "churn": false
-    },
-    {
      "id": "1b3858d0-e387-461a-ba20-a797d5c6aeac",
      "app": "Unacademy",
      "rating": 5,
@@ -2761,16 +2721,6 @@
      "thumbs": 0,
      "quote": "pravin sir has in this app",
      "text": "pravin sir has in this app",
-     "churn": false
-    },
-    {
-     "id": "f91ebcb7-c8f1-4db9-9a73-611e7d9eb955",
-     "app": "ALLEN",
-     "rating": 5,
-     "date": "2026-10-09",
-     "thumbs": 0,
-     "quote": "very helpful app for allen ofline students",
-     "text": "A very helpful app for allen ofline students",
      "churn": false
     },
     {
@@ -5524,66 +5474,6 @@
      "churn": false
     },
     {
-     "id": "af3a5337-57b9-4b1b-b254-2ae92fb37693",
-     "app": "PW",
-     "rating": 5,
-     "date": "2026-12-21",
-     "thumbs": 0,
-     "quote": "India's no 1 learning app",
-     "text": "It is India's no 1 learning app Most Democratization of Education in India founder Alakh Pandey Sir Allahabad(Prayagraj) works in Every Field of Study Qualty Education And Students My self My brother in Neet Freid Got selected From PW Yakeen Sangram Batches",
-     "churn": false
-    },
-    {
-     "id": "cddf67e9-f9e2-4592-9e52-07964ea112da",
-     "app": "PW",
-     "rating": 5,
-     "date": "2026-12-21",
-     "thumbs": 0,
-     "quote": "low cost and more quality",
-     "text": "low cost and more quality 😉",
-     "churn": false
-    },
-    {
-     "id": "7f6c3e85-7025-46ca-9031-43ecf27810b3",
-     "app": "PW",
-     "rating": 5,
-     "date": "2026-12-21",
-     "thumbs": 0,
-     "quote": "very good app",
-     "text": "very good app for educational purpose",
-     "churn": false
-    },
-    {
-     "id": "2c386b41-71ab-4654-b180-fb27ea23459e",
-     "app": "PW",
-     "rating": 5,
-     "date": "2026-12-21",
-     "thumbs": 0,
-     "quote": "pw 🔟 year old student",
-     "text": "pw 🔟 year old student",
-     "churn": false
-    },
-    {
-     "id": "35f9d6ab-a2be-4912-b10f-77ffe9ac4084",
-     "app": "PW",
-     "rating": 5,
-     "date": "2026-12-21",
-     "thumbs": 0,
-     "quote": "bahut achcha crash course",
-     "text": "bahut achcha crash course se padhaai karne ke liye",
-     "churn": false
-    },
-    {
-     "id": "3babbb0d-d7aa-4d1c-989d-8c15aad2fcb8",
-     "app": "PW",
-     "rating": 5,
-     "date": "2026-12-21",
-     "thumbs": 0,
-     "quote": "experience with pw is nice",
-     "text": "my experience with pw is nice",
-     "churn": false
-    },
-    {
      "id": "e3d7b639-05b0-4097-93da-9b757eeb1029",
      "app": "Vedantu",
      "rating": 5,
@@ -5771,196 +5661,6 @@
      "thumbs": 0,
      "quote": "nice teacher asim sir",
      "text": "nice teacher asim sir",
-     "churn": false
-    },
-    {
-     "id": "ba266f68-ff1e-4303-bdc4-ee6fe6094753",
-     "app": "PW",
-     "rating": 5,
-     "date": "2026-12-21",
-     "thumbs": 0,
-     "quote": "very bestt platform to ace ur exams",
-     "text": "very bestt platform to ace ur exams I m neet aspirant 2027 thank you very much alakh sir",
-     "churn": false
-    },
-    {
-     "id": "b4ac2b5f-de08-4089-9875-60285b70eab3",
-     "app": "PW",
-     "rating": 5,
-     "date": "2026-12-21",
-     "thumbs": 0,
-     "quote": "This platform help me study easier",
-     "text": "This platform help me study easier and get good marks. THANKYOU physics wallah and team✨",
-     "churn": false
-    },
-    {
-     "id": "6b326f27-b4bb-4fdb-b9d6-d3ee6ab64ff6",
-     "app": "PW",
-     "rating": 5,
-     "date": "2026-12-21",
-     "thumbs": 0,
-     "quote": "best and learning skills",
-     "text": "best and learning skills and importance to make question and decide what to do",
-     "churn": false
-    },
-    {
-     "id": "d9bcf5db-6529-4a0f-b13a-2b3832792ca2",
-     "app": "PW",
-     "rating": 5,
-     "date": "2026-12-21",
-     "thumbs": 0,
-     "quote": "very good 💯 students spp",
-     "text": "very good 💯 students spp",
-     "churn": false
-    },
-    {
-     "id": "1859b224-e084-4936-b571-d813a413dde8",
-     "app": "PW",
-     "rating": 5,
-     "date": "2026-12-21",
-     "thumbs": 0,
-     "quote": "Everything works smoothly",
-     "text": "Everything works smoothly and the service is very fast. Keep up the good work!\" (सब कुछ बहुत अच्छे से काम करता है और सर्विस बहुत तेज़ है। अच्छा काम जारी रखें!)",
-     "churn": false
-    },
-    {
-     "id": "0c8c25fb-8106-40ea-a25f-c50f65a2e2fc",
-     "app": "PW",
-     "rating": 5,
-     "date": "2026-12-21",
-     "thumbs": 0,
-     "quote": "very supportive for study",
-     "text": "very supportive for study✍🏻✍🏻✍🏻😘",
-     "churn": false
-    },
-    {
-     "id": "22f67511-7961-4843-815f-3aca9b53ee71",
-     "app": "PW",
-     "rating": 5,
-     "date": "2026-12-21",
-     "thumbs": 0,
-     "quote": "this plateform is amezing for study",
-     "text": "this plateform is amezing for study and to make dream in success",
-     "churn": false
-    },
-    {
-     "id": "0f6a9fb4-3e3c-463d-9bd8-aed7cd658b33",
-     "app": "PW",
-     "rating": 5,
-     "date": "2026-12-21",
-     "thumbs": 0,
-     "quote": "best education app ever",
-     "text": "best education app ever",
-     "churn": false
-    },
-    {
-     "id": "7986ba47-0589-44cc-9ae7-fdc13cdd2142",
-     "app": "PW",
-     "rating": 5,
-     "date": "2026-12-21",
-     "thumbs": 0,
-     "quote": "very good platform for students",
-     "text": "very good platform for students for middle class children and students",
-     "churn": false
-    },
-    {
-     "id": "25e8e612-4fe4-48f7-bed2-ea527a8a6050",
-     "app": "PW",
-     "rating": 5,
-     "date": "2026-12-21",
-     "thumbs": 0,
-     "quote": "Amazing App",
-     "text": "Amazing App 🤩 Alakh pandey sir I love you 😎",
-     "churn": false
-    },
-    {
-     "id": "1a06f01c-406e-44a7-8b0a-2e795f947bad",
-     "app": "PW",
-     "rating": 5,
-     "date": "2026-12-21",
-     "thumbs": 0,
-     "quote": "One of the best application",
-     "text": "One of the best application on playstore, app store, apple store and etc..",
-     "churn": false
-    },
-    {
-     "id": "194c06e6-180e-4fb9-8c65-93e72b88c79c",
-     "app": "PW",
-     "rating": 5,
-     "date": "2026-12-21",
-     "thumbs": 0,
-     "quote": "I love it so much",
-     "text": "the one you thank you❤️❤️ thank you❤️❤️ for the next few days ago I was a🎇 good day😊 of the year old boy I have to do it for you to be in my life and I'm still waiting on my own place and I'm so happy that was so good night🫲 I have a great👏👏👍 day of school🎒📚 and I love you so you can do your mom is the best friend I don't know🤔🤔 how❓🤔🤔 to get to know that I don't have any of my favorite❤️ song🎵 is it just me and you will be on your phone number I have a🎇 great and I love it so much",
-     "churn": false
-    },
-    {
-     "id": "c9e52301-7c32-4cbb-b647-74cbdec44039",
-     "app": "PW",
-     "rating": 5,
-     "date": "2026-12-21",
-     "thumbs": 0,
-     "quote": "VERY GOOD LEARNING PLATFORM",
-     "text": "VERY GOOD LEARNING PLATFORM",
-     "churn": false
-    },
-    {
-     "id": "979e54ba-1561-4357-8800-6fbd843b3731",
-     "app": "PW",
-     "rating": 5,
-     "date": "2026-12-21",
-     "thumbs": 0,
-     "quote": "very very important online channels",
-     "text": "very very important online channels for the PW and secure Life the other peoples proud of you Alexa 💟 🙏 has been the",
-     "churn": false
-    },
-    {
-     "id": "759f0a36-137c-488c-bde2-0680ac39b0b5",
-     "app": "PW",
-     "rating": 5,
-     "date": "2026-12-21",
-     "thumbs": 0,
-     "quote": "This is a best platform for students",
-     "text": "This is a best platform for students",
-     "churn": false
-    },
-    {
-     "id": "edebcdce-a5f5-47d0-af31-45e1b1bb6ccb",
-     "app": "PW",
-     "rating": 5,
-     "date": "2026-12-21",
-     "thumbs": 0,
-     "quote": "op app",
-     "text": "op app padlo chahe kahin Se Manjil mile yahin se",
-     "churn": false
-    },
-    {
-     "id": "2cd48419-925c-4b3d-8329-734545e0c3e8",
-     "app": "PW",
-     "rating": 5,
-     "date": "2026-12-21",
-     "thumbs": 0,
-     "quote": "Physics wallah is a very good platform for study",
-     "text": "Physics wallah is a very good platform for study❤️",
-     "churn": false
-    },
-    {
-     "id": "3a1c7b5f-c344-48b1-bc37-55d991ca04e4",
-     "app": "PW",
-     "rating": 5,
-     "date": "2026-12-21",
-     "thumbs": 0,
-     "quote": "World 's best educational platform.",
-     "text": "World 's best educational platform.",
-     "churn": false
-    },
-    {
-     "id": "3008db5c-5a9d-41f8-be29-67c045f07638",
-     "app": "PW",
-     "rating": 5,
-     "date": "2026-12-21",
-     "thumbs": 0,
-     "quote": "it's very good",
-     "text": "it's very good 👍😊",
      "churn": false
     },
     {
@@ -6854,16 +6554,6 @@
      "churn": false
     },
     {
-     "id": "c9ab97b4-1915-4741-8ba0-76690b62f2aa",
-     "app": "PW",
-     "rating": 5,
-     "date": "2026-12-24",
-     "thumbs": 0,
-     "quote": "best platform for students",
-     "text": "best platform for students",
-     "churn": false
-    },
-    {
      "id": "a8f01ad8-df77-4c8a-88d1-61a78676ef82",
      "app": "PW",
      "rating": 5,
@@ -6901,16 +6591,6 @@
      "thumbs": 0,
      "quote": "very good for 10 th student by pravin sir",
      "text": "very good for 10 th student by pravin sir topper batch 🥰🥰🥰🥰🥰🥰🥰🥰🥰",
-     "churn": false
-    },
-    {
-     "id": "909abd26-5ca3-447d-8b05-15af8925ba88",
-     "app": "ALLEN",
-     "rating": 5,
-     "date": "2026-12-25",
-     "thumbs": 0,
-     "quote": "It is the best app for online learning",
-     "text": "It is the best app for online learning.It provides free video lectures,notes,practice sets and free test papers. It has also best offline coaching Centre where we get to see AIR 1 in JEE and neet .",
      "churn": false
     },
     {
@@ -7021,16 +6701,6 @@
      "thumbs": 0,
      "quote": "world bestest teachers",
      "text": "pw is bestest online flat form for study i am a neet aspirants and here in pw neet faculty are world bestest teachers 💗💗💗 love you pw 🩵🩵🩵",
-     "churn": false
-    },
-    {
-     "id": "aa23b7e9-d2ea-449e-99e7-0a86bc77cbf6",
-     "app": "PW",
-     "rating": 5,
-     "date": "2026-12-25",
-     "thumbs": 0,
-     "quote": "mixed one",
-     "text": "My experience with the PW app has been a mixed one. The app provides good-quality lectures, helpful teachers and affordable batches. The teachers explain concepts in a way that makes learning easier, especially for students preparing for competitive exams. However, there are some areas that need improvement. Sometimes students face technical issues, payment problems and difficulties navigating the app. The overall experience could be much better if the app were smoother and more user-friendly.",
      "churn": false
     },
     {
@@ -7262,21 +6932,291 @@
      "quote": "explain the concept very nice",
      "text": "this app is extremely good and there are many teacher who explain the concept very nice mainly Pravin Randhawa sir teaches us maths and science and this app also content mission 100 book I prefer to all students that they should install this app.",
      "churn": false
+    },
+    {
+     "id": "d923e531-8403-4ee0-9774-9f779669751a",
+     "app": "PW",
+     "rating": 5,
+     "date": "2026-12-27",
+     "thumbs": 0,
+     "quote": "best app ever use to study",
+     "text": "best app ever use to study",
+     "churn": false
+    },
+    {
+     "id": "34e3efb6-9e23-4029-ba3a-59742535a2bf",
+     "app": "PW",
+     "rating": 5,
+     "date": "2026-12-27",
+     "thumbs": 0,
+     "quote": "best app for study",
+     "text": "best app for study",
+     "churn": false
+    },
+    {
+     "id": "559ad97d-1dc3-4520-9c46-7599ddecb388",
+     "app": "PW",
+     "rating": 5,
+     "date": "2026-12-27",
+     "thumbs": 0,
+     "quote": "teachers are highly educated",
+     "text": "excellent stydy app . we can study in home by this aap . teachers are highly educated. thanks pw.",
+     "churn": false
+    },
+    {
+     "id": "edf55d14-2944-4f52-bfb6-5b67fd3044e0",
+     "app": "PW",
+     "rating": 5,
+     "date": "2026-12-27",
+     "thumbs": 0,
+     "quote": "with best teachers",
+     "text": "Really amazing app for exam . with best teachers",
+     "churn": false
+    },
+    {
+     "id": "3ff7131f-1d07-4471-87a3-69d4b8f101c0",
+     "app": "PW",
+     "rating": 5,
+     "date": "2026-12-27",
+     "thumbs": 0,
+     "quote": "bestest faculty",
+     "text": "bestest faculty, members,and The ceo Alakh pandey sir",
+     "churn": false
+    },
+    {
+     "id": "9aad21e7-6d40-4418-952e-79b370fc5808",
+     "app": "PW",
+     "rating": 5,
+     "date": "2026-12-27",
+     "thumbs": 0,
+     "quote": "nata sir is outstanding teacher",
+     "text": "nata sir is outstanding teacher our explanation to very dhip concept.in botany ✅✅👍🙂",
+     "churn": false
+    },
+    {
+     "id": "84d19395-4a27-4fc9-a509-0db2790bc314",
+     "app": "PW",
+     "rating": 5,
+     "date": "2026-12-27",
+     "thumbs": 0,
+     "quote": "this platform is very crazy and very helpful",
+     "text": "this platform is very crazy and very helpful for you exams",
+     "churn": false
+    },
+    {
+     "id": "f0688ae1-b344-458f-985e-d6ac589651a9",
+     "app": "PW",
+     "rating": 5,
+     "date": "2026-12-27",
+     "thumbs": 0,
+     "quote": "Excellent online study app",
+     "text": "Excellent online study app",
+     "churn": false
+    },
+    {
+     "id": "f3bc2b2c-00a5-40a3-b915-527d2fd7095b",
+     "app": "PW",
+     "rating": 5,
+     "date": "2026-12-27",
+     "thumbs": 0,
+     "quote": "poor studen and rich student aha dono koi padh sakta hai",
+     "text": "poor studen and rich student aha dono koi padh sakta hai",
+     "churn": false
+    },
+    {
+     "id": "660d0c88-58ce-4ec5-ab9a-cbef6f159820",
+     "app": "PW",
+     "rating": 5,
+     "date": "2026-12-26",
+     "thumbs": 0,
+     "quote": "these platforms is very helpful and amazing",
+     "text": "these platforms is very helpful and amazing to you. you will start from prepration jee/neet exam.I say start now ...",
+     "churn": false
+    },
+    {
+     "id": "56104234-5984-4d3a-9ee9-6b9acc9c46f8",
+     "app": "PW",
+     "rating": 5,
+     "date": "2026-12-26",
+     "thumbs": 0,
+     "quote": "Very good platform for online study",
+     "text": "Very good platform for online study",
+     "churn": false
+    },
+    {
+     "id": "a568d2e7-e3b9-4c71-992e-425ce090b3d5",
+     "app": "PW",
+     "rating": 5,
+     "date": "2026-12-26",
+     "thumbs": 0,
+     "quote": "best app for students",
+     "text": "best app for students",
+     "churn": false
+    },
+    {
+     "id": "0449b921-c135-44b5-93cd-b9d460bb1bf5",
+     "app": "PW",
+     "rating": 5,
+     "date": "2026-12-26",
+     "thumbs": 0,
+     "quote": "best teaching faculty in India",
+     "text": "such a great educational app I had seen ever with best teaching faculty in India with such a great offers on batch and books so please jee and neet Asprints you should start preparation from here only and must follw lecturer instructions blindly which is more than sufficient for your dream college's",
+     "churn": false
+    },
+    {
+     "id": "7a24297d-f119-4761-9139-2256037285b8",
+     "app": "PW",
+     "rating": 5,
+     "date": "2026-12-26",
+     "thumbs": 0,
+     "quote": "This app is very useful.",
+     "text": "This app is very useful.",
+     "churn": false
+    },
+    {
+     "id": "b380f4cd-54de-42f3-80d3-26886fa7b5b3",
+     "app": "PW",
+     "rating": 5,
+     "date": "2026-12-26",
+     "thumbs": 0,
+     "quote": "this plateform is best plateform for teaching",
+     "text": "this plateform is best plateform for teaching",
+     "churn": false
+    },
+    {
+     "id": "e3a5f03f-50cf-41e3-ae7f-45c4fa7eac2b",
+     "app": "PW",
+     "rating": 5,
+     "date": "2026-12-26",
+     "thumbs": 0,
+     "quote": "very good platform for study",
+     "text": "very good platform for study",
+     "churn": false
+    },
+    {
+     "id": "dd6d5f0c-4e9b-4857-8514-30ac86618cce",
+     "app": "PW",
+     "rating": 5,
+     "date": "2026-12-26",
+     "thumbs": 0,
+     "quote": "India ka Best Education Channel PW",
+     "text": "India ka Best Education Channel PW",
+     "churn": false
+    },
+    {
+     "id": "5222cbc0-49b5-4d59-93b1-7f98c9838c59",
+     "app": "PW",
+     "rating": 5,
+     "date": "2026-12-26",
+     "thumbs": 0,
+     "quote": "Overall a good learning application",
+     "text": "Overall a good learning application",
+     "churn": false
+    },
+    {
+     "id": "878d1ea1-cbb2-4661-9382-c2e76dd08851",
+     "app": "PW",
+     "rating": 5,
+     "date": "2026-12-26",
+     "thumbs": 0,
+     "quote": "This is good app help to improve myself",
+     "text": "This is good app help to improve myself and score well done in board class",
+     "churn": false
+    },
+    {
+     "id": "6609e918-b8b3-437f-bc8c-5d8a69ce1970",
+     "app": "PW",
+     "rating": 5,
+     "date": "2026-12-26",
+     "thumbs": 0,
+     "quote": "India's bestest learning platform",
+     "text": "India's bestest learning platform is physically wallah",
+     "churn": false
+    },
+    {
+     "id": "044a93dc-aacb-43de-91bb-94e96a59f9da",
+     "app": "PW",
+     "rating": 5,
+     "date": "2026-12-26",
+     "thumbs": 0,
+     "quote": "very amazing for reading",
+     "text": "very amazing for reading",
+     "churn": false
+    },
+    {
+     "id": "585ecd4d-f9d2-42b2-a755-6ff39c77fd12",
+     "app": "PW",
+     "rating": 5,
+     "date": "2026-12-26",
+     "thumbs": 0,
+     "quote": "well platform for all students",
+     "text": "well platform for all students",
+     "churn": false
+    },
+    {
+     "id": "5290eeef-aa83-418c-adac-e13a645377c8",
+     "app": "PW",
+     "rating": 5,
+     "date": "2026-12-26",
+     "thumbs": 0,
+     "quote": "bht hi axa platform h for study",
+     "text": "bht hi axa platform h for study",
+     "churn": false
+    },
+    {
+     "id": "f8f5cab4-6278-48e3-879a-c151783621fa",
+     "app": "PW",
+     "rating": 5,
+     "date": "2026-12-26",
+     "thumbs": 0,
+     "quote": "STUDENTS FIRST CHOICE",
+     "text": "STUDENTS FIRST CHOICE ☺️",
+     "churn": false
+    },
+    {
+     "id": "74d0b698-3637-408f-bcb0-5d930052f972",
+     "app": "PW",
+     "rating": 5,
+     "date": "2026-12-26",
+     "thumbs": 0,
+     "quote": "best app for jee and neet",
+     "text": "best app for jee and neet",
+     "churn": false
+    },
+    {
+     "id": "524d50bf-39a2-489d-b3b9-46b6ac528218",
+     "app": "Vedantu",
+     "rating": 5,
+     "date": "2026-12-26",
+     "thumbs": 0,
+     "quote": "very good for studying",
+     "text": "very good for studying help me score good mark",
+     "churn": false
+    },
+    {
+     "id": "ade951c2-7a1c-430a-8776-8ed6243d07c3",
+     "app": "Unacademy",
+     "rating": 5,
+     "date": "2026-12-27",
+     "thumbs": 0,
+     "quote": "mam you are the best biology teacher",
+     "text": "mam you are the best biology teacher in world and your experience is very huge mam am very glad to you are my biology educators",
+     "churn": false
     }
    ]
   },
   {
    "name": "Study Resources & AI Doubt Solving",
-   "count": 87,
+   "count": 88,
    "by_app": {
-    "Vedantu": 24,
+    "Vedantu": 25,
     "Unacademy": 5,
     "ALLEN": 47,
     "PW": 11
    },
-   "avg_rating": 4.11,
+   "avg_rating": 4.16,
    "churn": 2,
-   "neg_share": 0.16,
+   "neg_share": 0.15,
    "confidence": "ok",
    "quotes": [
     {
@@ -7520,6 +7460,16 @@
      "churn": false
     },
     {
+     "id": "4aad3a62-0121-4805-be42-18ddd215b558",
+     "app": "ALLEN",
+     "rating": 5,
+     "date": "2026-11-29",
+     "thumbs": 2,
+     "quote": "contain many of questions",
+     "text": "I like it most. It contain many of questions and video which help much in study.",
+     "churn": false
+    },
+    {
      "id": "67edb7a7-6071-48f5-8215-c4b98c4609be",
      "app": "Unacademy",
      "rating": 1,
@@ -7680,16 +7630,6 @@
      "churn": false
     },
     {
-     "id": "4aad3a62-0121-4805-be42-18ddd215b558",
-     "app": "ALLEN",
-     "rating": 5,
-     "date": "2026-11-29",
-     "thumbs": 1,
-     "quote": "contain many of questions",
-     "text": "I like it most. It contain many of questions and video which help much in study.",
-     "churn": false
-    },
-    {
      "id": "1d6d072f-6a0f-4a88-b148-8579ed59dee1",
      "app": "ALLEN",
      "rating": 1,
@@ -7717,16 +7657,6 @@
      "thumbs": 0,
      "quote": "modules ka scanner bhi scan nhi hota",
      "text": "bhut hi bekaar he yha pr modules ka scanner bhi scan nhi hota he wahiyad he",
-     "churn": false
-    },
-    {
-     "id": "3660dd15-2065-42d9-9691-7764086fca03",
-     "app": "PW",
-     "rating": 1,
-     "date": "2026-12-21",
-     "thumbs": 0,
-     "quote": "mission 100 not free",
-     "text": "mission 100 not free for yakeen",
      "churn": false
     },
     {
@@ -7827,6 +7757,16 @@
      "thumbs": 0,
      "quote": "doubt of student are not solved",
      "text": "it was good and perfect ☺️👍👍☺️🎉🎉💝 but doubt of student are not solved 😕😞 but the studying with this app is really good",
+     "churn": false
+    },
+    {
+     "id": "ca0ee724-535b-4733-b2e8-41002d2e8de2",
+     "app": "Vedantu",
+     "rating": 4,
+     "date": "2026-12-27",
+     "thumbs": 0,
+     "quote": "collect the material in one platform",
+     "text": "it's useful for collect the material in one platform and guidance",
      "churn": false
     },
     {
@@ -8148,21 +8088,31 @@
      "quote": "give the term 2 notes",
      "text": "I want you to give the term 2 notes also to us",
      "churn": false
+    },
+    {
+     "id": "4e47a2be-069b-415a-9be2-04f31923cc48",
+     "app": "PW",
+     "rating": 5,
+     "date": "2026-12-26",
+     "thumbs": 0,
+     "quote": "makes student curious by xp and streak",
+     "text": "good app and it also makes student curious by xp and streak",
+     "churn": false
     }
    ]
   },
   {
    "name": "App Stability & Crash Fixes",
-   "count": 63,
+   "count": 67,
    "by_app": {
     "Vedantu": 8,
-    "Unacademy": 26,
+    "Unacademy": 25,
     "ALLEN": 17,
-    "PW": 12
+    "PW": 17
    },
-   "avg_rating": 2.29,
+   "avg_rating": 2.31,
    "churn": 3,
-   "neg_share": 0.65,
+   "neg_share": 0.64,
    "confidence": "ok",
    "quotes": [
     {
@@ -8190,7 +8140,7 @@
      "app": "ALLEN",
      "rating": 2,
      "date": "2026-10-18",
-     "thumbs": 4,
+     "thumbs": 5,
      "quote": "takes too much time to load",
      "text": "\"This app takes too much time to load, and lags are too common. It gets irritating at times when you just get stuck, and even notifications fail to open.\"",
      "churn": false
@@ -8226,6 +8176,16 @@
      "churn": false
     },
     {
+     "id": "11365d21-59b8-4259-a7b0-3321ed87d11a",
+     "app": "PW",
+     "rating": 5,
+     "date": "2026-12-23",
+     "thumbs": 3,
+     "quote": "App crashes and can't even able to login",
+     "text": "App crashes and can't even able to login it says error try again after some time I have to give mains in January and these type of problems are taking place. I only have problem with the app. the issue is resolved",
+     "churn": false
+    },
+    {
      "id": "87a739b5-cb68-4ec4-98de-4ecaf06cbdf3",
      "app": "Unacademy",
      "rating": 1,
@@ -8233,16 +8193,6 @@
      "thumbs": 2,
      "quote": "so many bugs",
      "text": "it's been 2 years and still the app is Worst, With so many bugs I don't even think they test there app",
-     "churn": false
-    },
-    {
-     "id": "9cde02b3-3012-416b-afe9-424077e33806",
-     "app": "Unacademy",
-     "rating": 1,
-     "date": "2026-09-24",
-     "thumbs": 2,
-     "quote": "classes are not showing in the app",
-     "text": "Extremely disappointed with Unacademy. My scheduled classes are not showing in the app, and despite contacting support multiple times and following their instructions to uninstall and reinstall the app, the issue is still not resolved. I’m missing my classes because of this, and there is no proper support or solution being provided. I have been left with no other option but to raise this publicly. Please take immediate action and resolve this issue.",
      "churn": false
     },
     {
@@ -8303,6 +8253,16 @@
      "thumbs": 2,
      "quote": "TECH TEAM VERY POOR SLOVE ISSUE",
      "text": "TECH TEAM VERY POOR SLOVE ISSUE.",
+     "churn": false
+    },
+    {
+     "id": "12a8b92e-feea-41fc-a3fc-5cb28eabf140",
+     "app": "ALLEN",
+     "rating": 2,
+     "date": "2026-12-17",
+     "thumbs": 2,
+     "quote": "takes forever to load",
+     "text": "the application is good and has good quality question but app never works takes forever to load",
      "churn": false
     },
     {
@@ -8386,16 +8346,6 @@
      "churn": false
     },
     {
-     "id": "12a8b92e-feea-41fc-a3fc-5cb28eabf140",
-     "app": "ALLEN",
-     "rating": 2,
-     "date": "2026-12-17",
-     "thumbs": 1,
-     "quote": "takes forever to load",
-     "text": "the application is good and has good quality question but app never works takes forever to load",
-     "churn": false
-    },
-    {
      "id": "8b2638a9-e875-46ba-91f3-5e704a7d1b56",
      "app": "Unacademy",
      "rating": 3,
@@ -8426,6 +8376,16 @@
      "churn": false
     },
     {
+     "id": "f5c442e6-4435-4e92-a1f3-6925de2e6838",
+     "app": "ALLEN",
+     "rating": 4,
+     "date": "2026-11-30",
+     "thumbs": 1,
+     "quote": "some times it crashes",
+     "text": "best study app ever!!! new feature are coming up over time making it more reliable!! just some times it crashes over or take some time to load but still best of all!!!",
+     "churn": false
+    },
+    {
      "id": "1369b123-7507-46a7-be66-6f45ab53abb8",
      "app": "Vedantu",
      "rating": 4,
@@ -8443,16 +8403,6 @@
      "thumbs": 1,
      "quote": "it's not opening all all",
      "text": "why unacademy app is not working, it's not opening all all, give solution.",
-     "churn": false
-    },
-    {
-     "id": "11365d21-59b8-4259-a7b0-3321ed87d11a",
-     "app": "PW",
-     "rating": 5,
-     "date": "2026-12-23",
-     "thumbs": 1,
-     "quote": "App crashes and can't even able to login",
-     "text": "App crashes and can't even able to login it says error try again after some time I have to give mains in January and these type of problems are taking place. I only have problem with the app. the issue is resolved",
      "churn": false
     },
     {
@@ -8586,6 +8536,26 @@
      "churn": false
     },
     {
+     "id": "74c0550b-823a-4750-ae3f-c557d72328f1",
+     "app": "PW",
+     "rating": 1,
+     "date": "2026-12-27",
+     "thumbs": 0,
+     "quote": "Desktop par cal nahi raha hai",
+     "text": "Desktop par cal nahi raha hai",
+     "churn": false
+    },
+    {
+     "id": "a6e51cc5-85f6-45da-b86f-d97954cb05e1",
+     "app": "PW",
+     "rating": 1,
+     "date": "2026-12-26",
+     "thumbs": 0,
+     "quote": "many glitch",
+     "text": "many glitch wah yaad hai bahut buri chij hai aur bug bhi hai",
+     "churn": false
+    },
+    {
      "id": "26aed5a8-64b5-432a-a898-08cb6b90a90f",
      "app": "ALLEN",
      "rating": 2,
@@ -8636,6 +8606,16 @@
      "churn": false
     },
     {
+     "id": "3f2d64f4-a9fd-481a-9af2-5abc0c55171f",
+     "app": "PW",
+     "rating": 2,
+     "date": "2026-12-26",
+     "thumbs": 0,
+     "quote": "too much technical issues",
+     "text": "too much technical issues 😕😑",
+     "churn": false
+    },
+    {
      "id": "7ae36a76-3457-4adb-a2c6-502aedf6edc5",
      "app": "ALLEN",
      "rating": 3,
@@ -8663,6 +8643,16 @@
      "thumbs": 0,
      "quote": "there are so many technical glitches",
      "text": "unacademy have good teachers but I just want to say that there are so many technical glitches and no fixation for that every minute is precious for students but still there is so much technical glitch bcus of it I have to face problems during live class too , pls do something for that if u are really concerned for students",
+     "churn": false
+    },
+    {
+     "id": "c3061253-0845-4c28-8288-b3539bec8b9d",
+     "app": "PW",
+     "rating": 3,
+     "date": "2026-12-26",
+     "thumbs": 0,
+     "quote": "it shows NETWORK ISSUE",
+     "text": "I gave pw 5 stars before but now it is too frustrating that in every week for 1 to 2 day when I want to open the app it shows NETWORK ISSUE (but there is no network issue in real 😑),try again,something went wrong etc.. that make unnecessary backlog of my lectures.. but the teachers and education quality is so best that made me forget my issues.. that's what all I want to say....otherwise it is the best education platform..❤",
      "churn": false
     },
     {
@@ -8703,16 +8693,6 @@
      "thumbs": 0,
      "quote": "software is still slow",
      "text": "software is still slow 🐌",
-     "churn": false
-    },
-    {
-     "id": "f5c442e6-4435-4e92-a1f3-6925de2e6838",
-     "app": "ALLEN",
-     "rating": 4,
-     "date": "2026-11-30",
-     "thumbs": 0,
-     "quote": "some times it crashes",
-     "text": "best study app ever!!! new feature are coming up over time making it more reliable!! just some times it crashes over or take some time to load but still best of all!!!",
      "churn": false
     },
     {
@@ -8784,19 +8764,29 @@
      "quote": "app is crashing so much",
      "text": "like the teachers and other features excellent but app is worst it will crash many times and the pw will take so much time just to open i kindly request to solve this problem app is crashing so much",
      "churn": false
+    },
+    {
+     "id": "d5e5cab3-2c60-46a8-8eae-f9e750d043d7",
+     "app": "PW",
+     "rating": 5,
+     "date": "2026-12-26",
+     "thumbs": 0,
+     "quote": "performance of the app is remarkable",
+     "text": "The best learning platform overall is very good and the performance of the app is remarkable it's great",
+     "churn": false
     }
    ]
   },
   {
    "name": "Test Series & Academic Data Accuracy",
-   "count": 52,
+   "count": 53,
    "by_app": {
     "Vedantu": 12,
     "Unacademy": 7,
     "ALLEN": 28,
-    "PW": 5
+    "PW": 6
    },
-   "avg_rating": 3.29,
+   "avg_rating": 3.25,
    "churn": 4,
    "neg_share": 0.42,
    "confidence": "ok",
@@ -8852,6 +8842,16 @@
      "churn": false
     },
     {
+     "id": "b1201e8c-bac1-4612-be39-dc6f1f396a86",
+     "app": "ALLEN",
+     "rating": 1,
+     "date": "2026-11-29",
+     "thumbs": 4,
+     "quote": "AIR and percentile don't give any real idea",
+     "text": "Disappointed with the JEE (Main + Adv) Major Test Series (OLTS). At the time of purchasing, I was told that thousands of students would appear in these tests, which is why I enrolled to check my national-level standing. However, my recent Major Test result shows an All India Rank out of only 60 students. With such a small student pool, the AIR and percentile don't give any real idea of competition. Please merge the online test series pool with the larger All India / CBT student base so students",
+     "churn": false
+    },
+    {
      "id": "887e6e33-90e9-4949-b4d9-73e90a69c6ff",
      "app": "ALLEN",
      "rating": 5,
@@ -8869,16 +8869,6 @@
      "thumbs": 3,
      "quote": "ncert page number provided of solutions are all wrong",
      "text": "ncert page number provided of solutions are all wrong check before giving answers",
-     "churn": false
-    },
-    {
-     "id": "b1201e8c-bac1-4612-be39-dc6f1f396a86",
-     "app": "ALLEN",
-     "rating": 1,
-     "date": "2026-11-29",
-     "thumbs": 3,
-     "quote": "AIR and percentile don't give any real idea",
-     "text": "Disappointed with the JEE (Main + Adv) Major Test Series (OLTS). At the time of purchasing, I was told that thousands of students would appear in these tests, which is why I enrolled to check my national-level standing. However, my recent Major Test result shows an All India Rank out of only 60 students. With such a small student pool, the AIR and percentile don't give any real idea of competition. Please merge the online test series pool with the larger All India / CBT student base so students",
      "churn": false
     },
     {
@@ -8992,6 +8982,16 @@
      "churn": false
     },
     {
+     "id": "d71b26f0-2d47-4a51-9315-fd1969c5742e",
+     "app": "ALLEN",
+     "rating": 1,
+     "date": "2026-12-22",
+     "thumbs": 1,
+     "quote": "Very inaccurate information answer is given",
+     "text": "very bad because after doing hw answers are not showing and Very inaccurate information answer is given in some questions",
+     "churn": false
+    },
+    {
      "id": "6cb09066-9e81-4d0b-b951-271499390d1d",
      "app": "ALLEN",
      "rating": 3,
@@ -9092,16 +9092,6 @@
      "churn": false
     },
     {
-     "id": "d71b26f0-2d47-4a51-9315-fd1969c5742e",
-     "app": "ALLEN",
-     "rating": 1,
-     "date": "2026-12-22",
-     "thumbs": 0,
-     "quote": "Very inaccurate information answer is given",
-     "text": "very bad because after doing hw answers are not showing and Very inaccurate information answer is given in some questions",
-     "churn": false
-    },
-    {
      "id": "e6941d24-25eb-47dc-b1a5-ecf8d8b97b54",
      "app": "PW",
      "rating": 1,
@@ -9119,6 +9109,16 @@
      "thumbs": 0,
      "quote": "Very poor performance of this app especially for PW store and RTS test.",
      "text": "Very poor performance of this app especially for PW store and RTS test.",
+     "churn": false
+    },
+    {
+     "id": "324b3e5b-08a7-4aa7-8c49-9dce8374bb61",
+     "app": "PW",
+     "rating": 1,
+     "date": "2026-12-27",
+     "thumbs": 0,
+     "quote": "test section only includes the New NCERT syllabus",
+     "text": "Subject: Feature Request & Feedback for Pi Lens: Old NCERT Test Syllabus & Student Discussion box Include Old NCERT Syllabus in Tests: Currently, the test section only includes the New NCERT syllabus. Many competitive exams and students still refer to chapters and place a reply box in battle of pi lens plz through which Students can talk to each other on topics that will improve Our learning time",
      "churn": false
     },
     {
@@ -9325,16 +9325,16 @@
   },
   {
    "name": "Support Ticket Resolution & Helpdesk",
-   "count": 46,
+   "count": 44,
    "by_app": {
     "Vedantu": 3,
-    "Unacademy": 30,
+    "Unacademy": 29,
     "ALLEN": 4,
-    "PW": 9
+    "PW": 8
    },
-   "avg_rating": 1.87,
+   "avg_rating": 1.91,
    "churn": 10,
-   "neg_share": 0.74,
+   "neg_share": 0.73,
    "confidence": "ok",
    "quotes": [
     {
@@ -9348,6 +9348,16 @@
      "churn": false
     },
     {
+     "id": "c70e9720-8823-4cba-82ca-ff866b411cf7",
+     "app": "PW",
+     "rating": 1,
+     "date": "2026-12-22",
+     "thumbs": 19,
+     "quote": "support representatives are extremely rude",
+     "text": "WORST TEST SERIES! I purchased RTS Pro in July!!! even in December, I have still not received my Rankers kit . Despite multiple calls and emails, the issue remains unresolved. To make matters worse, the RTS support representatives are extremely rude and unprofessional. They interrupt customers, refuse to listen to their concerns, and even disconnect calls abruptly. This is highly disappointing and unacceptable. I expect PW to resolve this issue immediately and ensure better customer support.",
+     "churn": false
+    },
+    {
      "id": "500cfa33-a03c-4e6e-858b-72146725dc67",
      "app": "Unacademy",
      "rating": 5,
@@ -9358,21 +9368,11 @@
      "churn": false
     },
     {
-     "id": "c70e9720-8823-4cba-82ca-ff866b411cf7",
-     "app": "PW",
-     "rating": 1,
-     "date": "2026-12-22",
-     "thumbs": 15,
-     "quote": "support representatives are extremely rude",
-     "text": "WORST TEST SERIES! I purchased RTS Pro in July!!! even in December, I have still not received my Rankers kit . Despite multiple calls and emails, the issue remains unresolved. To make matters worse, the RTS support representatives are extremely rude and unprofessional. They interrupt customers, refuse to listen to their concerns, and even disconnect calls abruptly. This is highly disappointing and unacceptable. I expect PW to resolve this issue immediately and ensure better customer support.",
-     "churn": false
-    },
-    {
      "id": "0652ddfc-a022-4784-a45b-d854f17d73bf",
      "app": "PW",
      "rating": 1,
      "date": "2026-12-22",
-     "thumbs": 11,
+     "thumbs": 14,
      "quote": "worst customer service in the world",
      "text": "I think, Pw has the worst customer service in the world.  I told my issue million times,u promise to resolve it but still, instead of solve it Just spam humne solve kardiya, feedback dedo, we think,I think etc. I told DPP is not uploaded for 4 subjects 10-15 dayss earlier many times. Where are they , a complete useless management.",
      "churn": false
@@ -9466,16 +9466,6 @@
      "quote": "mere pese west hogye",
      "text": "7841385 ticket I'd. 1 month's hogya live class me problem aa rhai h . technical team se koi support nhi mil raha h. very bad service. subscription k liye din me 25 bar call aa jata h. but subscription lene k bad class nhi chalti to koi solution nhi dete.. 1 months se pareshan hu me. mere pese west hogye.. very bad service h..",
      "churn": true
-    },
-    {
-     "id": "e029bf18-dda0-4ac5-a5ec-54528f8c93ca",
-     "app": "Unacademy",
-     "rating": 1,
-     "date": "2026-09-24",
-     "thumbs": 2,
-     "quote": "muskan name staff responsible of very bad service",
-     "text": "muskan name staff responsible of very bad service, that told me about whole level of academy her behavior is a big loss of this academy i don't know how can u put your aggression on your registration person.if i refused to join than how can u say me a demotivated person.u hv no right to talk like this ... think the higher authority of this academy. I would like to told whole matter to higher authority of this academy. a very bad experience..",
-     "churn": false
     },
     {
      "id": "e5696c99-93d3-4450-904b-05bc5aafcbc0",
@@ -9606,16 +9596,6 @@
      "quote": "Customer support is equally disappointing",
      "text": "Very bad experience with Unacademy. I purchased CATs and OMETs mainly for CMAT preparation, but important topics like Business Entrepreneurship and GK were not properly covered. I messaged teachers regarding my doubts, but my messages were not even seen and I received no response at all. Customer support is equally disappointing. Scheduled calls never happen, and their helpline is often busy. I also faced unresolved archived lecture issues earlier. I eventually had to buy another subscription.",
      "churn": true
-    },
-    {
-     "id": "1ab6f9e7-ee6e-488c-9979-e7adc2266b07",
-     "app": "PW",
-     "rating": 1,
-     "date": "2026-12-21",
-     "thumbs": 1,
-     "quote": "no response from the representatives",
-     "text": "very bad no response from the representatives after buying the course",
-     "churn": false
     },
     {
      "id": "5a204b50-45bf-4a39-992c-6d491f8dbaa3",
@@ -9808,7 +9788,7 @@
     "Vedantu": 4,
     "PW": 14
    },
-   "avg_rating": 2.15,
+   "avg_rating": 2.23,
    "churn": 5,
    "neg_share": 0.75,
    "confidence": "ok",
@@ -9874,6 +9854,16 @@
      "churn": true
     },
     {
+     "id": "1f3e6585-db69-4128-a6e8-19f8b566bb0e",
+     "app": "PW",
+     "rating": 1,
+     "date": "2026-12-23",
+     "thumbs": 4,
+     "quote": "I can't even download lectures",
+     "text": "I can't even download lectures.. And i had tried to download notes from chrome (website) but how many days i have to face these issues. What are the technical teams doing, every hour is important for 10000+ students.",
+     "churn": false
+    },
+    {
      "id": "2c5ca08c-eb32-414e-97f0-c125e46a9301",
      "app": "Unacademy",
      "rating": 2,
@@ -9881,16 +9871,6 @@
      "thumbs": 4,
      "quote": "recorded classes are not working",
      "text": "app is not working properly and is a very bad experience not continuity now it's going worst it's going to worst and I'm not taking classes app is not working properly the recorded classes are not working 😕",
-     "churn": false
-    },
-    {
-     "id": "1f3e6585-db69-4128-a6e8-19f8b566bb0e",
-     "app": "PW",
-     "rating": 1,
-     "date": "2026-12-23",
-     "thumbs": 3,
-     "quote": "I can't even download lectures",
-     "text": "I can't even download lectures.. And i had tried to download notes from chrome (website) but how many days i have to face these issues. What are the technical teams doing, every hour is important for 10000+ students.",
      "churn": false
     },
     {
@@ -9974,13 +9954,13 @@
      "churn": false
     },
     {
-     "id": "41f4c631-2d3a-4370-955d-8bb916ec69d7",
-     "app": "PW",
+     "id": "00fc22cb-42b5-4816-8784-e97aa11c0f4f",
+     "app": "Unacademy",
      "rating": 1,
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "thumbs": 1,
-     "quote": "class v rook rook ke chlti hai",
-     "text": "wifi se app on hi nhi ho rha hai 5g network hone ke baad v dwnld me v issue rhete hai class v rook rook ke chlti hai 🙁🙁🙁🙁",
+     "quote": "frequent pausing issues during live classes",
+     "text": "I'm facing frequent pausing issues during live classes, and recorded lectures also keep pausing due to glitches. It's becoming difficult to study smoothly. Please look into this issue and fix it as soon as possible. I hope the technical team takes this feedback seriously.",
      "churn": false
     },
     {
@@ -10084,23 +10064,13 @@
      "churn": false
     },
     {
-     "id": "d42d5f52-2429-4f3e-ada6-7681539c3711",
+     "id": "69ef724b-0ffe-45ff-b198-73399e7babcb",
      "app": "PW",
      "rating": 1,
-     "date": "2026-12-21",
+     "date": "2026-12-26",
      "thumbs": 0,
-     "quote": "buffering vedio and audio",
-     "text": "buffering vedio and audio",
-     "churn": false
-    },
-    {
-     "id": "00fc22cb-42b5-4816-8784-e97aa11c0f4f",
-     "app": "Unacademy",
-     "rating": 1,
-     "date": "2026-12-22",
-     "thumbs": 0,
-     "quote": "frequent pausing issues during live classes",
-     "text": "I'm facing frequent pausing issues during live classes, and recorded lectures also keep pausing due to glitches. It's becoming difficult to study smoothly. Please look into this issue and fix it as soon as possible. I hope the technical team takes this feedback seriously.",
+     "quote": "when i starts recorded class it says licence cheaper",
+     "text": "when ever from last few days when i starts recorded class it says licence cheaper i reported this issue then also there is no any solution.",
      "churn": false
     },
     {
@@ -10174,6 +10144,16 @@
      "churn": false
     },
     {
+     "id": "286ea0a5-890b-4b5f-842e-33ca0a078020",
+     "app": "PW",
+     "rating": 4,
+     "date": "2026-12-27",
+     "thumbs": 0,
+     "quote": "it will become poor resolution it become very lag",
+     "text": "one bug I have found, during watching a lecture if I click on any empty space to forward 10 seconds or to pause the lecture it will become poor resolution it become very lag so fix it soon please",
+     "churn": false
+    },
+    {
      "id": "994083be-60bd-4ce9-b93b-9c912f35e630",
      "app": "ALLEN",
      "rating": 5,
@@ -10219,14 +10199,14 @@
    "name": "Course Discovery & Search Navigation",
    "count": 38,
    "by_app": {
-    "Unacademy": 24,
+    "Unacademy": 23,
     "ALLEN": 5,
     "Vedantu": 2,
-    "PW": 7
+    "PW": 8
    },
    "avg_rating": 2.0,
-   "churn": 4,
-   "neg_share": 0.71,
+   "churn": 3,
+   "neg_share": 0.74,
    "confidence": "ok",
    "quotes": [
     {
@@ -10250,33 +10230,23 @@
      "churn": true
     },
     {
-     "id": "7a1eac3b-17ff-4646-98ed-6a151b662cf5",
-     "app": "Unacademy",
-     "rating": 1,
-     "date": "2026-09-24",
-     "thumbs": 7,
-     "quote": "My savings were successfully wasted",
-     "text": "Very disappointing experience. The batch becomes inaccessible anytime and says “Archived.” When I complained, they shared a link to some entertaining person’s course instead of the proper course from the experienced educator I was looking at. I guess the platform was about studying from the educators of your choice, rather than studying from the educators they want to entertain you with. My savings were successfully wasted.",
-     "churn": true
+     "id": "323cff5f-3e59-4fa9-b5fa-8fc5eec85e92",
+     "app": "PW",
+     "rating": 3,
+     "date": "2026-12-24",
+     "thumbs": 10,
+     "quote": "removed almost everything from there library section",
+     "text": "I downloaded this app 2 years back from now right then the app was sooo good it had everything a student would need not only after purchasing subscription but there was so much available for free too, but now the app is not so good they have removed almost everything from there library section, which had things available for free. Now it just have some dramatic so called motivation videos. My only complain is about that section only and the rest is still good.",
+     "churn": false
     },
     {
      "id": "6d1f2b53-f3e2-4051-bfd2-bce7df356e4a",
      "app": "ALLEN",
      "rating": 2,
      "date": "2026-11-07",
-     "thumbs": 6,
+     "thumbs": 7,
      "quote": "home page is full of ad",
      "text": "Allen home page is full of ad. (Like- tallentex, what's new e.t. c), So it is hard to use,It would be helpful if there was an option in the app interface to remove ads for a better user experience.",
-     "churn": false
-    },
-    {
-     "id": "323cff5f-3e59-4fa9-b5fa-8fc5eec85e92",
-     "app": "PW",
-     "rating": 3,
-     "date": "2026-12-24",
-     "thumbs": 6,
-     "quote": "removed almost everything from there library section",
-     "text": "I downloaded this app 2 years back from now right then the app was sooo good it had everything a student would need not only after purchasing subscription but there was so much available for free too, but now the app is not so good they have removed almost everything from there library section, which had things available for free. Now it just have some dramatic so called motivation videos. My only complain is about that section only and the rest is still good.",
      "churn": false
     },
     {
@@ -10287,16 +10257,6 @@
      "thumbs": 2,
      "quote": "past lectures to dhundne me dikkat hoti h",
      "text": "classes to sahi h par app ka format bhot ganda h past lectures to dhundne me dikkat hoti h d",
-     "churn": false
-    },
-    {
-     "id": "288ac6e8-6b3b-4076-a759-292f92e006dc",
-     "app": "Unacademy",
-     "rating": 1,
-     "date": "2026-09-24",
-     "thumbs": 2,
-     "quote": "interface change kijiye thoda simple kijiye",
-     "text": "app ko open karne pr video apne aap shuru ho jati hai batches k baare me iska interface change kijiye thoda simple kijiye kaafi complicated hai. 🙏🏻🙏🏻",
      "churn": false
     },
     {
@@ -10550,6 +10510,26 @@
      "churn": true
     },
     {
+     "id": "8e3c4b99-8f61-4cf3-801a-67351bde19ae",
+     "app": "PW",
+     "rating": 1,
+     "date": "2026-12-26",
+     "thumbs": 0,
+     "quote": "app itna confusing hai",
+     "text": "mene b pharm batch liya first year ki and app itna confusing hai bohot jyada pura content diya bhi nhi he practicala ka our notes bhi nhi proved hai ache se jo video ka sequence he bilkul brabr nhi he sare sub ke teacher apna apna diff diff kr rahe he bohot bura batch hai bilkul kuch acha proved nhi he pura canfuse hai pls sudhare aap pls",
+     "churn": false
+    },
+    {
+     "id": "0273acd8-f628-4d6c-9a38-260d89fa7dc9",
+     "app": "Unacademy",
+     "rating": 1,
+     "date": "2026-12-26",
+     "thumbs": 0,
+     "quote": "when I searched the educator it didn't show anything",
+     "text": "I have enrolled in the unacademy offline centre near my house and the teachers there told md that the classes are recorded and can be accessed by students bur I tried for many days and when I searched the educator it didn't show anything and it told me to pay 1 rupee and the rest subscription it's really frustrating.",
+     "churn": false
+    },
+    {
      "id": "066b50e5-1194-4a50-a49d-1bfb6276f33e",
      "app": "PW",
      "rating": 2,
@@ -10600,29 +10580,29 @@
      "churn": false
     },
     {
-     "id": "8893bb99-e98f-4c11-8c0d-330b5a2cc19d",
+     "id": "df28573b-1416-409b-ae82-213703a2b178",
      "app": "PW",
      "rating": 5,
-     "date": "2026-12-21",
+     "date": "2026-12-27",
      "thumbs": 0,
-     "quote": "bring batches for B.A. Economics",
-     "text": "It's a humble request to PW that kindly bring batches for B.A. Economics (hons) as well.🙏🏻🙏🏻",
+     "quote": "I can't join fix the problem",
+     "text": "I am trying to enroll in pace commerce 2027 free batch but it is not working I can't join fix the problem",
      "churn": false
     }
    ]
   },
   {
    "name": "Payments, Refunds & Auto-Renewal",
-   "count": 33,
+   "count": 35,
    "by_app": {
-    "Vedantu": 8,
+    "Vedantu": 9,
     "Unacademy": 17,
     "ALLEN": 5,
-    "PW": 3
+    "PW": 4
    },
-   "avg_rating": 1.39,
-   "churn": 18,
-   "neg_share": 0.88,
+   "avg_rating": 1.37,
+   "churn": 20,
+   "neg_share": 0.89,
    "confidence": "ok",
    "quotes": [
     {
@@ -10680,7 +10660,7 @@
      "app": "ALLEN",
      "rating": 1,
      "date": "2026-10-10",
-     "thumbs": 7,
+     "thumbs": 8,
      "quote": "asked refund not done",
      "text": "joined course in maddenaguda Hyderabad branch teaching not good. asked refund not done. even stopped on-line course too cheating by Allen. no response from local team",
      "churn": true
@@ -10706,6 +10686,16 @@
      "churn": true
     },
     {
+     "id": "87d27a03-2ec7-421b-8a91-0593297fd6f5",
+     "app": "PW",
+     "rating": 1,
+     "date": "2026-12-24",
+     "thumbs": 6,
+     "quote": "they don't even return it",
+     "text": "This app is very bad, if you buy a batch then they don't even return it, I sent an email within 3 hours of purchase but still they didn't return it, I didn't take even a single class, still these are very useless friend.",
+     "churn": false
+    },
+    {
      "id": "c804d7c1-a540-4745-8b3f-edd3101a4cd7",
      "app": "Vedantu",
      "rating": 1,
@@ -10724,16 +10714,6 @@
      "quote": "total scam of an edtech platform",
      "text": "Honestly, what a total scam of an edtech platform. They promise a full refund when you enroll, but the moment you ask for your money back, they completely ghost you. The teachers act like picking up a doubt call is a massive burden, yet they spam your notifications nonstop begging for full ratings just to hype up their flashy infrastructure and for popularity. They are absolute money eaters who only care about your cash, not your education. If I could give negative stars, I would. Stay far away!",
      "churn": true
-    },
-    {
-     "id": "87d27a03-2ec7-421b-8a91-0593297fd6f5",
-     "app": "PW",
-     "rating": 1,
-     "date": "2026-12-24",
-     "thumbs": 5,
-     "quote": "they don't even return it",
-     "text": "This app is very bad, if you buy a batch then they don't even return it, I sent an email within 3 hours of purchase but still they didn't return it, I didn't take even a single class, still these are very useless friend.",
-     "churn": false
     },
     {
      "id": "b4111e17-dcab-480d-9372-7c05c6050015",
@@ -10936,6 +10916,26 @@
      "churn": true
     },
     {
+     "id": "736a704a-e1c7-4175-83d4-fa871e5e120f",
+     "app": "PW",
+     "rating": 1,
+     "date": "2026-12-27",
+     "thumbs": 0,
+     "quote": "mujhe refund chahiye",
+     "text": "ye app bahut bekar hai meri tabiyat kharab hai mujhe bed rest bola hai mujhe refund chahiye par online batch refund ka koi option nahi hai ye bahut galat baat mera paisa pura barbaad ho gaya😭😭😭 pw sabse ghatiya app hai mere paise mujhe wapis kardo please😭😭😭",
+     "churn": true
+    },
+    {
+     "id": "c361ef80-a46d-4d90-bc6b-94950c7fa7b2",
+     "app": "Vedantu",
+     "rating": 1,
+     "date": "2026-12-26",
+     "thumbs": 0,
+     "quote": "पैसा बेकार जाएगा",
+     "text": ", इसके online class को कोई मत खरीदिए एक बार ले लीजिए तो फिर पैसा बेकार जाएगा",
+     "churn": true
+    },
+    {
      "id": "85497cc2-0afa-4350-8120-bf8834484608",
      "app": "PW",
      "rating": 4,
@@ -10959,16 +10959,16 @@
   },
   {
    "name": "Sales Calls & Telemarketing Frequency",
-   "count": 31,
+   "count": 34,
    "by_app": {
-    "Unacademy": 27,
-    "Vedantu": 1,
+    "Unacademy": 28,
+    "Vedantu": 2,
     "ALLEN": 2,
-    "PW": 1
+    "PW": 2
    },
-   "avg_rating": 1.42,
-   "churn": 9,
-   "neg_share": 0.87,
+   "avg_rating": 1.38,
+   "churn": 10,
+   "neg_share": 0.88,
    "confidence": "ok",
    "quotes": [
     {
@@ -11000,16 +11000,6 @@
      "quote": "keep calling, reminding you about buying a product",
      "text": "once installed they will keep calling, reminding you about buying a product, even if you don't use the app . Did what you mentioned in reply still the same behaviour.",
      "churn": false
-    },
-    {
-     "id": "ce3a938f-9eac-4d19-92a5-3427786aafc3",
-     "app": "Unacademy",
-     "rating": 1,
-     "date": "2026-09-24",
-     "thumbs": 3,
-     "quote": "mane app uninstall kr diya",
-     "text": "they call every day two to three times very annoying and disturbing to sell their course what kind is this behavior is they not understand they are bothering so much. mane app uninstall kr diya inki in phone krne k karan presan hokar ye log phir bhi call krna band nhi kr rhe h koi bhi inka app install mt krna ek baar unke pass aapka number chla gya to ye pure saal phn krte rhege din m 2-3 baar mne inke itne sare number block kr diye h phir bhi daily nye number se din m 2-3 baar call aata h.",
-     "churn": true
     },
     {
      "id": "3064f952-871a-41b7-b3b9-c03f3f10cb9d",
@@ -11252,6 +11242,46 @@
      "churn": true
     },
     {
+     "id": "404a0bcf-7248-4c27-8285-12928ad795bb",
+     "app": "PW",
+     "rating": 1,
+     "date": "2026-12-27",
+     "thumbs": 0,
+     "quote": "forced selling and misbehave",
+     "text": "serious threat to data protection of student, staff can easily accessible personal information and call then via their personal number, I have filled complain yesterday but no response from pw, forced selling and misbehave a serious concern",
+     "churn": false
+    },
+    {
+     "id": "d5fdde5c-22fb-436b-8371-78d295a08803",
+     "app": "Vedantu",
+     "rating": 1,
+     "date": "2026-12-26",
+     "thumbs": 0,
+     "quote": "before admission they call and torture",
+     "text": "worst to use before admission they call and torture after than they don't respond us",
+     "churn": false
+    },
+    {
+     "id": "0254aaef-6312-45af-856b-ed54bf95694b",
+     "app": "Unacademy",
+     "rating": 1,
+     "date": "2026-12-26",
+     "thumbs": 0,
+     "quote": "do not install",
+     "text": "do not install if u give ur phone number they will call u from different mobile numbers forcing u to purchase they have poor integrity. I have already told them not to contact me but they still call me.",
+     "churn": true
+    },
+    {
+     "id": "9e09e7ee-4336-42e7-a613-fdd3052c5b83",
+     "app": "Unacademy",
+     "rating": 1,
+     "date": "2026-12-26",
+     "thumbs": 0,
+     "quote": "already deleted my account",
+     "text": "this mf still call me everyday its very disgusting while i have already deleted my account .",
+     "churn": true
+    },
+    {
      "id": "46df89c0-c6c4-4bb1-8584-012b6764b95e",
      "app": "Unacademy",
      "rating": 3,
@@ -11285,16 +11315,16 @@
   },
   {
    "name": "Book Delivery & Logistics",
-   "count": 24,
+   "count": 22,
    "by_app": {
     "Vedantu": 4,
     "Unacademy": 8,
     "ALLEN": 1,
-    "PW": 11
+    "PW": 9
    },
-   "avg_rating": 1.21,
-   "churn": 7,
-   "neg_share": 0.96,
+   "avg_rating": 1.23,
+   "churn": 6,
+   "neg_share": 0.95,
    "confidence": "ok",
    "quotes": [
     {
@@ -11306,6 +11336,16 @@
      "quote": "still haven't received the included modules",
      "text": "I enrolled in Prateek Jain Sir’s Physics Beast Pro batch on 3rd September based on friends' recommendations. While the lectures are decent, it is 8th December and I still haven't received the included modules, DPPs, or notes my order status is stuck on \"package is being prepared.\" Most callback requests are ignored, and across 4 calls, support only gave empty promises to follow up before ghosting me. Extremely disappointed by this irresponsible behavior my parents and I've completely lost trust",
      "churn": true
+    },
+    {
+     "id": "4db315ed-b7f0-473f-ad96-76751fa34a53",
+     "app": "PW",
+     "rating": 1,
+     "date": "2026-12-24",
+     "thumbs": 16,
+     "quote": "my order has still not been delivered",
+     "text": "I am extremely disappointed with the delivery service of Physics Wallah (PW). I placed an order through the PW app, but unfortunately, my order has still not been delivered. This kind of experience is very frustrating and disappointing for a customer who trusts your platform. When a student orders books or study materials, they expect them to arrive on time because these materials are important for their studies and preparation. However, PW's delivery service has not met my expectations at all.",
+     "churn": false
     },
     {
      "id": "cf30d236-24e3-4cdc-a4b5-32055a9c5286",
@@ -11326,16 +11366,6 @@
      "quote": "didn't send a single study books",
      "text": "Purchased a subscription worth 40 thousand, they didn't send a single study books it's been 90 days. Very poor service. The tracking id they provided below sent wrong books. don't take any batches of this coaching. very frustrating and poor service",
      "churn": true
-    },
-    {
-     "id": "4db315ed-b7f0-473f-ad96-76751fa34a53",
-     "app": "PW",
-     "rating": 1,
-     "date": "2026-12-24",
-     "thumbs": 9,
-     "quote": "my order has still not been delivered",
-     "text": "I am extremely disappointed with the delivery service of Physics Wallah (PW). I placed an order through the PW app, but unfortunately, my order has still not been delivered. This kind of experience is very frustrating and disappointing for a customer who trusts your platform. When a student orders books or study materials, they expect them to arrive on time because these materials are important for their studies and preparation. However, PW's delivery service has not met my expectations at all.",
-     "churn": false
     },
     {
      "id": "d79f08b2-3e65-418b-8ccc-2021fbeda69d",
@@ -11428,16 +11458,6 @@
      "churn": false
     },
     {
-     "id": "f28a0892-81de-44ea-8533-4f74294e9031",
-     "app": "PW",
-     "rating": 1,
-     "date": "2026-12-21",
-     "thumbs": 1,
-     "quote": "Ordered books on 11 December, with an expected delivery of 16–19 December, but the date was extended",
-     "text": "Very disappointing experience with PW Store. Ordered books on 11 December, with an expected delivery of 16–19 December, but the date was extended to 26 December and the order remained undispatched due to stock unavailability. Customer support provides delayed email responses, and promised callbacks never happen. I want my books, not a refund. These delays directly affect students' exam preparation. PW seriously needs to improve its inventory management, dispatch process and customer support.",
-     "churn": false
-    },
-    {
      "id": "b270ac86-7178-4e7c-b0fb-e47047890dec",
      "app": "PW",
      "rating": 1,
@@ -11445,16 +11465,6 @@
      "thumbs": 1,
      "quote": "they never delivered",
      "text": "trash app bunch of scammers i ordered jee pyqs and paid 1500 rs but they never delivered i requested in their email 4 times but its always we are reaching your delivery man and after three weeks they cancelled my order total scam",
-     "churn": true
-    },
-    {
-     "id": "5659e076-7c50-4d5b-b23e-7aface7172c1",
-     "app": "PW",
-     "rating": 1,
-     "date": "2026-12-21",
-     "thumbs": 1,
-     "quote": "I want my money back",
-     "text": "this app is really my worst experience 😭.I am student of class 12 .maine 1 month phele batch liya tha brahmastra batch me aur abhi Tak Mera kit delivery nhi hua .aur weekly test kholane pe khulte nhi kuch bhi padhya hua samajh nhi ata..I am feeling regretting to take this batch. I want my money back 😭....I am really depressed with this app 💔.. really",
      "churn": true
     },
     {
@@ -12110,9 +12120,9 @@
     "ALLEN": 14,
     "PW": 7
    },
-   "avg_rating": 2.17,
+   "avg_rating": 2.29,
    "churn": 5,
-   "neg_share": 0.66,
+   "neg_share": 0.63,
    "confidence": "ok",
    "quotes": [
     {
@@ -12213,16 +12223,6 @@
      "thumbs": 1,
      "quote": "do not join allen hyderabad",
      "text": "do not join allen hyderabad",
-     "churn": false
-    },
-    {
-     "id": "833eb3fe-e832-4fd1-8a71-fda5c2ad0895",
-     "app": "PW",
-     "rating": 1,
-     "date": "2026-12-21",
-     "thumbs": 1,
-     "quote": "lied me about batch features",
-     "text": "lied me about batch features . degraded service .",
      "churn": false
     },
     {
@@ -12464,73 +12464,83 @@
      "quote": "just wonderful",
      "text": "just wonderful,, nothing else...❤️❤️❤️",
      "churn": false
+    },
+    {
+     "id": "a30f4758-efc4-4f77-b494-b7e59e8ef86f",
+     "app": "PW",
+     "rating": 5,
+     "date": "2026-12-26",
+     "thumbs": 0,
+     "quote": "what about CAIIB exam?",
+     "text": "what about CAIIB exam?has anyone to say anything about it",
+     "churn": false
     }
    ]
   }
  ],
  "recommendations": [
   {
-   "title": "Automated Refund & Subscription Management Portal",
+   "title": "Payment Integrity & Automated Refund Processing",
    "theme": "Payments, Refunds & Auto-Renewal",
-   "problem": "This theme has the lowest average rating (1.39) and the highest churn risk with 18 explicit churn mentions across 33 reviews (88% negative share).",
-   "proposal": "Build a self-service refund request module within the app with real-time status tracking to eliminate manual friction and 'wasted money' sentiment.",
-   "metric": "Reduction in churn mentions related to billing and increase in refund processing speed.",
+   "problem": "This theme has the highest churn risk with 20 mentions across 35 reviews and a critical 1.37 rating. Users report double billing and refusal of promised refunds.",
+   "proposal": "Implement an automated refund tracking dashboard and a 'one-click' refund request window for the first 7 days of subscription to reduce financial anxiety and churn.",
+   "metric": "Reduction in churn mentions related to payments and 20% increase in payment success rate.",
    "evidence_ids": [
     "154ecffa-9c38-45ff-b4ac-d7ede7881e77",
     "9de3695f-61d8-4028-906e-8b648c8d661d",
-    "e3f69da9-832f-46f6-94d4-f01cc2013abc"
+    "9915ee52-14c3-4e15-9ec0-c9c32d4e9d26"
    ],
    "confidence": "ok"
   },
   {
-   "title": "Support Ticket Transparency & SLA Enforcement",
+   "title": "Support Ticket Transparency & Resolution SLA",
    "theme": "Support Ticket Resolution & Helpdesk",
-   "problem": "High volume of 46 reviews with a 1.87 rating; 10 churn mentions and 74% negative share due to unresolved applications and rude staff.",
-   "proposal": "Implement a transparent ticketing system where users can see their queue position and escalate tickets that exceed a 24-hour SLA.",
-   "metric": "Improvement in average rating for support-related reviews and reduction in 'unresolved' complaints.",
+   "problem": "High severity with a 1.91 rating and 10 churn mentions. Users report tickets being closed without resolution and rude representative behavior.",
+   "proposal": "Deploy a transparent ticketing system where users can see live status and 're-open' tickets if unresolved, coupled with a mandatory support quality audit.",
+   "metric": "Average Resolution Time (ART) and CSAT score post-ticket closure.",
    "evidence_ids": [
     "ac71ff82-522a-473b-93c7-8a1138b2f3a3",
-    "0652ddfc-a022-4784-a45b-d854f17d73bf",
-    "b3c9aa17-2c86-40da-8236-a3b58671fcd7"
+    "b3c9aa17-2c86-40da-8236-a3b58671fcd7",
+    "0652ddfc-a022-4784-a45b-d854f17d73bf"
    ],
    "confidence": "ok"
   },
   {
-   "title": "App Stability & Crash Mitigation Sprint",
+   "title": "App Stability & Crash Prevention Suite",
    "theme": "App Stability & Crash Fixes",
-   "problem": "63 reviews (65% negative) with a 2.29 rating; users report constant crashes and inability to view classes, leading to refund demands.",
-   "proposal": "Conduct a technical audit to fix memory leaks causing home screen crashes and optimize load times for class listings.",
-   "metric": "Decrease in crash-free session percentage and reduction in 'app crash' review keywords.",
+   "problem": "64% negative share across 67 reviews. Users are unable to login or are frequently kicked to the home screen, rendering the service unusable.",
+   "proposal": "Conduct a comprehensive technical debt sprint focusing on login authentication stability and memory leak fixes to prevent crashes during high-traffic periods.",
+   "metric": "Crash-free session percentage and reduction in 'app crash' review keywords.",
    "evidence_ids": [
     "cd91153f-a064-439b-bd77-2dfb58b65021",
-    "6a5ada1d-ae3b-4d29-bb3d-88bb6c5d35df",
-    "9cde02b3-3012-416b-afe9-424077e33806"
+    "11365d21-59b8-4259-a7b0-3321ed87d11a",
+    "87a739b5-cb68-4ec4-98de-4ecaf06cbdf3"
    ],
    "confidence": "ok"
   },
   {
-   "title": "Video Playback & Offline Download Reliability",
+   "title": "Video Player Optimization & Offline Access",
    "theme": "Video Streaming & Playback Performance",
-   "problem": "40 reviews with a 2.15 rating and 75% negative share; users are unable to play recorded courses or download lectures.",
-   "proposal": "Upgrade the video player to support adaptive bitrate streaming for low-network areas and fix the encrypted download storage pathing.",
-   "metric": "Increase in successful video start rates and reduction in 'network error' complaints.",
+   "problem": "75% negative share with 40 reviews. Students are unable to play recorded content or download lectures, which is core to the edtech value proposition.",
+   "proposal": "Upgrade the video player to support adaptive bitrate streaming for low-bandwidth areas and fix the encrypted offline download module.",
+   "metric": "Video start time latency and successful download completion rate.",
    "evidence_ids": [
-    "2b2696f5-c63d-4adf-b2ef-c13d432d5bff",
     "a06c278a-d4e3-467c-8dad-edd4f411734e",
-    "1f3e6585-db69-4128-a6e8-19f8b566bb0e"
+    "1f3e6585-db69-4128-a6e8-19f8b566bb0e",
+    "2c5ca08c-eb32-414e-97f0-c125e46a9301"
    ],
    "confidence": "ok"
   },
   {
-   "title": "Academic Content Audit & Custom Test Expansion",
-   "theme": "Test Series & Academic Data Accuracy",
-   "problem": "52 reviews with a 3.29 rating; users report incorrect NCERT page references and limitations in custom practice test chapter selection.",
-   "proposal": "Audit the question bank for metadata accuracy (NCERT pages) and increase the chapter limit for custom-generated practice tests.",
-   "metric": "Reduction in 'wrong solution' reports and increase in custom test completion rates.",
+   "title": "Ethical Telemarketing & Lead Management",
+   "theme": "Sales Calls & Telemarketing Frequency",
+   "problem": "88% negative share and 10 churn mentions. Excessive promotional calls are being perceived as harassment, leading to immediate app uninstalls.",
+   "proposal": "Implement a 'Do Not Call' (DNC) toggle within the app profile and cap sales outreach to a maximum of 2 attempts per week.",
+   "metric": "App retention rate post-registration and reduction in 'calling' related negative reviews.",
    "evidence_ids": [
-    "36006f38-4345-447d-b33f-ae6be70c02a5",
-    "f998a185-436e-43f2-a512-d1f27de66023",
-    "7d83e1ab-e3db-46bb-95a4-ee551ae2536a"
+    "8d2ee0d1-0312-4ca2-ae41-a1759ef5dd4f",
+    "1ba67209-07c9-4d37-b654-c137da266057",
+    "5f05d872-3590-43a9-8088-166ec8c7f1d1"
    ],
    "confidence": "ok"
   }
